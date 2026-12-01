@@ -1,6 +1,6 @@
 {
   "name": "areb",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "مولّد تدريبات الإعراب المبسّط بالقواعد — rule-based simplified i'rab drill generator, offline, with a reason for every answer.",
   "license": "Apache-2.0",
   "type": "module",
