@@ -1,0 +1,13 @@
+areb (أعرب)
+Copyright 2026 جمال أيمن (Gamal Ayman)
+
+This product includes software developed by Gamal Ayman.
+
+The Arabic grammar rules implemented here follow simplified i'rab as taught in
+Egyptian and wider Arabic primary schools: the verbal sentence (verb, fa'il,
+maf'ul bihi), the nominal sentence (mubtada and khabar), jarr and majrur, na't
+and hal, tamyiz and the number construction, and the original and secondary
+case markers.
+
+The annotated sentence bank in src/ was written by the author for this tool.
+No text is reproduced from any published source.
