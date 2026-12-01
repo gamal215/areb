@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this tool, please cite it as below."
+title: "أعرب — simplified Arabic i'rab drill generator"
+abstract: "Rule-based generator of simplified Arabic i'rab exercises for primary school: the verbal and nominal sentence, jarr and majrur, na't and hal, tamyiz and the number construction, and case markers. Every answer carries the grammar rule behind it, and every bank sentence is verified by the engine itself."
+authors:
+  - family-names: "أيمن"
+    given-names: "جمال"
+    alias: "Gamal Ayman"
+version: 0.2.0
+date-released: 2026-12-01
+license: Apache-2.0
+repository-code: "https://github.com/gamal215/areb"
+keywords:
+  - arabic
+  - grammar
+  - irab
+  - education
