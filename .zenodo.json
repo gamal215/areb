@@ -1,0 +1,15 @@
+{
+  "title": "أعرب — simplified Arabic i'rab drill generator",
+  "upload_type": "software",
+  "description": "<p>Rule-based generator of simplified Arabic i'rab exercises for primary school: the verbal and nominal sentence, jarr and majrur, na't and hal, tamyiz and the number construction, and case markers. Every answer carries the grammar rule behind it, and every bank sentence is verified by the engine itself.</p><p>Written by Gamal Ayman with AI assistance. Tested with the automated tests in the repository. No independent human review yet.</p>",
+  "creators": [
+    {
+      "name": "Ayman, Gamal",
+      "orcid": "0009-0009-6853-7174"
+    }
+  ],
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "version": "0.3.0",
+  "language": "eng"
+}
